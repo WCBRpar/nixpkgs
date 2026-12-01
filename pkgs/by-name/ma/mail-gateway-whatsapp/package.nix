@@ -6,5 +6,5 @@ fetchOdooAddon {
   owner = "OCA";
   repo = "mail";
   subdir = "mail_gateway_whatsapp";
-  hash = "sha256-hbW1TIIqFD/dq8DEKGChEBa9KORgcFUn4YuUCzUtGBg=";
+  hash = "sha256-Pke2dLvBVpW55rS2AeDF0jwfcyfajuY3gvBhmSNbfS0=";
 }
