@@ -5,5 +5,5 @@ fetchOdooAddon {
   owner = "OCA";
   repo = "l10n-brazil";
   subdir = "l10n_br_mdfe_spec";
-  hash = "sha256-/cvqA1TLWDqJF67AlapafzfytRPIChf6jUFN4pDbxp4=";
+  hash = "[200~sha256-McjpnQoVHpp0gPNHNytJMBFqTEa/yEnhG/4qEgughos=~";
 }
