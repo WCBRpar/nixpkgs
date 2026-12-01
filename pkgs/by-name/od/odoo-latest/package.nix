@@ -55,7 +55,7 @@ python.pkgs.buildPythonApplication rec {
   src = fetchzip {
     url = "https://nightly.odoo.com/${odoo_version}/nightly/src/odoo_${version}.zip";
     name = "odoo-${version}";
-    hash = "sha256-ccIT3AY5TYwlKDsrwAJNBmisrgp19vjJ198QGfwfmc0=";
+    hash = "sha256-HLFV1wbO8Y9B4H+I4bj93kDGMxs0mWaVv+hvEku3MbA=";
   };
 
   postPatch = ''
