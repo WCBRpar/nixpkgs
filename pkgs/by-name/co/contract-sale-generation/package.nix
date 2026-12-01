@@ -6,5 +6,5 @@ fetchOdooAddon {
   owner = "OCA";
   repo = "contract";
   subdir = "contract_sale_generation";
-  hash = "sha256-oc6BWeDUYmTausl3Kk3dbVKAwACaFCVpS+YxgG+Tqtk=";
+  hash = "sha256-Ctn8e9sSAzGaVMEAkOG++qqa8kJIUvxOmE9VuG9ISyk=";
 }
