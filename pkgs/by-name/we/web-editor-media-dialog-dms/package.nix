@@ -5,5 +5,5 @@ fetchOdooAddon {
   owner = "OCA";
   repo = "dms";
   subdir = "web_editor_media_dialog_dms";
-  hash = "sha256-5Tws+bloEQBq9aPi2n8B2ilXW+mEjMYvBgtMaVZd41Q=";
+  hash = "sha256-oR0RM530fLxbUyDw/gkWuF2VsNl6rXoe9Vl2hL4YRPo=";
 }
