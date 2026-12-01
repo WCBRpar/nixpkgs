@@ -6,5 +6,5 @@ fetchOdooAddon {
   owner = "OCA";
   repo = "partner-contact";
   subdir = "base_location_geonames_import";
-  hash = "sha256-6ZgFieD6Unm4R8fDZMvwq8EchXH70bRB1Nz3GYA1dbQ=";
+  hash = "sha256-vnTdG+zRbF3qnJmovcDfsC7+zXAAbabJCVdJ1ySyRb0=";
 }
