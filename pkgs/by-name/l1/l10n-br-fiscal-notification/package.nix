@@ -5,5 +5,5 @@ fetchOdooAddon {
   owner = "OCA";
   repo = "l10n-brazil";
   subdir = "l10n_br_fiscal_notification";
-  hash = "[200~sha256-McjpnQoVHpp0gPNHNytJMBFqTEa/yEnhG/4qEgughos=~";
+  hash = "sha256-McjpnQoVHpp0gPNHNytJMBFqTEa/yEnhG/4qEgughos=";
 }
