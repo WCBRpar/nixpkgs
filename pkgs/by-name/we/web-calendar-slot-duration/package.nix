@@ -6,5 +6,5 @@ fetchOdooAddon {
   owner = "OCA";
   repo = "web";
   subdir = "web_calendar_slot_duration";
-  hash = "sha256-/By85QzNC/KoNeAL6tocWWwlg2jsODMjidtgCfrGedg=";
+  hash = "sha256-Xx0DdL7Dzp2UvFCYYrIUkrKex13cfnWHDx2Li3b15RQ=";
 }
