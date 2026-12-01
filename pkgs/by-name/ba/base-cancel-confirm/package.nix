@@ -6,5 +6,5 @@ fetchOdooAddon {
   owner = "OCA";
   repo = "server-ux";
   subdir = "base_cancel_confirm";
-  hash = "sha256-ZAFd8q707ciesvOzy6yxyqofHipdXqlu2s+4eaz+9DI=";
+  hash = "sha256-iq32l8WUrKx+fFUjVDZb530/oHvc/xANalrsurcqJ9U=";
 }
