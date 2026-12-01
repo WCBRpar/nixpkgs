@@ -6,5 +6,5 @@ fetchOdooAddon {
   owner = "OCA";
   repo = "server-tools";
   subdir = "dbfilter_from_header";       # ← nome original do módulo Odoo (com underscore)
-  hash = "sha256-GjnzDMgVs4Mtf1rr5g/j8cyxphVhVm4d+baLWrbA9J0=";
+  hash = "sha256-LAn01bKoMt89DvcSqTwVZCDCXsoNuyCk9t3jNMcwzbo=";
 }
