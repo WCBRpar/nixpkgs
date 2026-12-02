@@ -29,14 +29,14 @@
 
 buildPythonPackage (finalAttrs: {
   pname = "shopify-spy";
-  version = "0.4.1";
+  version = "0.5.1";
   pyproject = true;
 
   src = fetchFromGitHub {
     owner = "ndgigliotti";
     repo = "shopify-spy";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-oPcL7zni9vi9cPJgBvlT6I9Ve0KmlUJdCuHsdskmR5c=";
+    hash = "sha256-P7ktj/I9C4OjnIzeHfK/z+/jkbgz88AG9G03qzobk2w=";
   };
 
   build-system = [ hatchling ];
@@ -50,7 +50,8 @@ buildPythonPackage (finalAttrs: {
     pyyaml
     rich
     typer
-  ];
+  ]
+  ++ httpx.optional-dependencies.socks;
 
   optional-dependencies = {
     excel = [ xlsxwriter ];
@@ -71,6 +72,9 @@ buildPythonPackage (finalAttrs: {
     # Runs the CLI against local servers with tight timeouts
     "e2e"
   ];
+
+  # Tests that start a local HTTP server fail in the Darwin sandbox without this
+  __darwinAllowLocalNetworking = true;
 
   pythonImportsCheck = [ "shopify_spy" ];
 

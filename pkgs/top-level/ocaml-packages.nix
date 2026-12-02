@@ -583,9 +583,7 @@ let
 
         either = callPackage ../development/ocaml-modules/either { };
 
-        elina = callPackage ../development/ocaml-modules/elina {
-          stdenv = pkgs.gcc13Stdenv;
-        };
+        elina = callPackage ../development/ocaml-modules/elina { };
 
         eliom = callPackage ../development/ocaml-modules/eliom { };
 
@@ -756,6 +754,18 @@ let
         gen_js_api = callPackage ../development/ocaml-modules/gen_js_api { };
 
         gendarme = callPackage ../development/ocaml-modules/gendarme { };
+
+        gendarme-csv = callPackage ../development/ocaml-modules/gendarme/encoders { type = "csv"; };
+
+        gendarme-ezjsonm = callPackage ../development/ocaml-modules/gendarme/encoders { type = "ezjsonm"; };
+
+        gendarme-json = callPackage ../development/ocaml-modules/gendarme/encoders { type = "json"; };
+
+        gendarme-toml = callPackage ../development/ocaml-modules/gendarme/encoders { type = "toml"; };
+
+        gendarme-yaml = callPackage ../development/ocaml-modules/gendarme/encoders { type = "yaml"; };
+
+        gendarme-yojson = callPackage ../development/ocaml-modules/gendarme/encoders { type = "yojson"; };
 
         genspio = callPackage ../development/ocaml-modules/genspio { };
 
@@ -1552,6 +1562,7 @@ let
         ocamlformat_0_27_0 = ocamlformat.override { version = "0.27.0"; };
         ocamlformat_0_28_1 = ocamlformat.override { version = "0.28.1"; };
         ocamlformat_0_29_0 = ocamlformat.override { version = "0.29.0"; };
+        ocamlformat_0_30_0 = ocamlformat.override { version = "0.30.0"; };
 
         ocamlformat = callPackage ../development/ocaml-modules/ocamlformat/ocamlformat.nix { };
 
@@ -1656,6 +1667,10 @@ let
         ojs = callPackage ../development/ocaml-modules/gen_js_api/ojs.nix { };
 
         omd = callPackage ../development/ocaml-modules/omd { };
+
+        omd_2 = callPackage ../development/ocaml-modules/omd {
+          version = "2.0.0.alpha4";
+        };
 
         opam-0install-cudf = callPackage ../development/ocaml-modules/opam-0install-cudf { };
 
@@ -1859,6 +1874,10 @@ let
         ppx_irmin = callPackage ../development/ocaml-modules/irmin/ppx.nix { };
 
         ppx_lun = callPackage ../development/ocaml-modules/lun/ppx.nix { };
+
+        ppx_marshal = callPackage ../development/ocaml-modules/ppx_marshal { };
+
+        ppx_marshal_ext = callPackage ../development/ocaml-modules/ppx_marshal_ext { };
 
         ppx_mikmatch = callPackage ../development/ocaml-modules/ppx_mikmatch { };
 

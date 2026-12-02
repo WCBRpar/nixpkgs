@@ -9,14 +9,12 @@
 
   aws-lc,
   bzip2,
-  foundationdb,
   pkg-config,
   rocksdb_11_8,
   rust-jemalloc-sys-unprefixed,
   sqlite,
   zstd,
 
-  withFoundationdb ? false,
   stalwartEnterprise ? false,
 }:
 let
@@ -24,7 +22,7 @@ let
 in
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "stalwart" + (lib.optionalString stalwartEnterprise "-enterprise");
-  version = "1.2.0";
+  version = "1.2.2";
 
   __structuredAttrs = true;
 
@@ -32,10 +30,10 @@ rustPlatform.buildRustPackage (finalAttrs: {
     owner = "stalwartlabs";
     repo = "stalwart";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-YZbnObGT94N31yQwEwERDeC0QoOOBs6oSxfbptRw1Zc=";
+    hash = "sha256-FVIOEftgj4lLESkYRrcEqFTkPUZAgGU8jD8D6itPFZg=";
   };
 
-  cargoHash = "sha256-2pMTJYkvmc3hryTv0N5aMD2VHiE52ZcCctJqZOC8uU8=";
+  cargoHash = "sha256-OtyYiYoRRyxQ1zuWei0ELlaprg+QfQtEUGEB9tcKhqo=";
 
   env = {
     ROCKSDB_INCLUDE_DIR = "${rocksdb}/include";
@@ -66,23 +64,23 @@ rustPlatform.buildRustPackage (finalAttrs: {
     rust-jemalloc-sys-unprefixed
     sqlite
     zstd
-  ]
-  ++ lib.optionals (stdenv.hostPlatform.isLinux && withFoundationdb) [ foundationdb ];
+  ];
 
-  # Issue: https://github.com/stalwartlabs/stalwart/issues/1104
+  # https://github.com/stalwartlabs/stalwart/blob/v1.2.2/.github/workflows/ci.yml#L360
   buildNoDefaultFeatures = true;
   buildFeatures = [
     "sqlite"
     "postgres"
     "mysql"
     "rocks"
+    "foundationdb"
     "s3"
     "redis"
+    "keep"
     "azure"
     "nats"
-    "keep"
+    "exchange"
   ]
-  ++ lib.optionals withFoundationdb [ "foundationdb" ]
   ++ lib.optionals stalwartEnterprise [ "enterprise" ];
 
   cargoBuildFlags = [
