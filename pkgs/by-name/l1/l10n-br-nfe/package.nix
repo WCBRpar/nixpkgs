@@ -1,9 +1,9 @@
 { fetchOdooAddon }:
 fetchOdooAddon {
   pname = "l10n-br-nfe";
-  version = "18.0";
+  version = "19.0";
   owner = "OCA";
   repo = "l10n-brazil";
   subdir = "l10n_br_nfe";
-  hash = "sha256-McjpnQoVHpp0gPNHNytJMBFqTEa/yEnhG/4qEgughos=";
+  hash = "sha256-BxCXk69ouDUdACd6U5kCATZoLs/gbWbjxJ7WwAFP+P4=";
 }
