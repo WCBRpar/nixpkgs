@@ -5,5 +5,5 @@ fetchOdooAddon {
   owner = "OCA";
   repo = "hr";
   subdir = "hr_employee_relative";
-  hash = "sha256-C5wUkufU5X26c046XXdkL4LQooTZIy07xYp8dlsWDNQ=";
+  hash = "sha256-DQATX2mcMdMY9eRn/XMm0prrd5ISRQ1hqIv14aCG6/M=";
 }
