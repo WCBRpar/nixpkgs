@@ -1157,6 +1157,33 @@ with pkgs;
     res-partner-linkedin-link = callPackage ../by-name/re/res-partner-linkedin-link/package.nix { };
     res-partner-mastodon-link = callPackage ../by-name/re/res-partner-mastodon-link/package.nix { };
 
+    # OCA/storage (19.0)
+    fs-attachment = callPackage ../by-name/fs/fs-attachment/package.nix { };
+    fs-attachment-environment = callPackage ../by-name/fs/fs-attachment-environment/package.nix { };
+    fs-attachment-s3 = callPackage ../by-name/fs/fs-attachment-s3/package.nix { };
+    fs-attachment-s3-environment = callPackage ../by-name/fs/fs-attachment-s3-environment/package.nix { };
+    fs-file = callPackage ../by-name/fs/fs-file/package.nix { };
+    fs-folder = callPackage ../by-name/fs/fs-folder/package.nix { };
+    fs-folder-demo = callPackage ../by-name/fs/fs-folder-demo/package.nix { };
+    fs-folder-ms-drive = callPackage ../by-name/fs/fs-folder-ms-drive/package.nix { };
+    fs-folder-webdav = callPackage ../by-name/fs/fs-folder-webdav/package.nix { };
+    fs-image = callPackage ../by-name/fs/fs-image/package.nix { };
+    fs-storage = callPackage ../by-name/fs/fs-storage/package.nix { };
+    fs-storage-environment = callPackage ../by-name/fs/fs-storage-environment/package.nix { };
+    fs-storage-ms-drive = callPackage ../by-name/fs/fs-storage-ms-drive/package.nix { };
+    image-tag = callPackage ../by-name/im/image-tag/package.nix { };
+    microsoft-drive-account = callPackage ../by-name/mi/microsoft-drive-account/package.nix { };
+    storage-backend = callPackage ../by-name/st/storage-backend/package.nix { };
+    storage-backend-ftp = callPackage ../by-name/st/storage-backend-ftp/package.nix { };
+    storage-backend-s3 = callPackage ../by-name/st/storage-backend-s3/package.nix { };
+    storage-backend-sftp = callPackage ../by-name/st/storage-backend-sftp/package.nix { };
+    storage-file = callPackage ../by-name/st/storage-file/package.nix { };
+    storage-image = callPackage ../by-name/st/storage-image/package.nix { };
+    storage-image-product = callPackage ../by-name/st/storage-image-product/package.nix { };
+    storage-media = callPackage ../by-name/st/storage-media/package.nix { };
+    storage-media-product = callPackage ../by-name/st/storage-media-product/package.nix { };
+    storage-thumbnail = callPackage ../by-name/st/storage-thumbnail/package.nix { };
+
     # OCA/web (19.0)
     web-widget-bokeh-chart = callPackage ../by-name/we/web-widget-bokeh-chart/package.nix { };
     web-calendar-slot-duration = callPackage ../by-name/we/web-calendar-slot-duration/package.nix { };
