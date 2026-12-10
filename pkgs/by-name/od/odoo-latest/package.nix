@@ -84,6 +84,7 @@ python.pkgs.buildPythonApplication rec {
       num2words
       openupgradelib
       email-validator
+      fsspec
       phonenumbers
       workalendar
       python-magic
@@ -109,12 +110,13 @@ python.pkgs.buildPythonApplication rec {
     erpbrasil-transmissao
     erpbrasil-edoc
 
-    # Outras dependências da localização
+    # Outras dependências da localização ou OCA
     num2words           # l10n_br
     brazilcep           # l10n_br
     brazilfiscalreport  # l10n_br
     nfelib              # l10n_br
     email-validator     # l10n_br
+    fsspec              # fs_storage
     openupgradelib      # l10n_br_hr_ressources
     phonenumbers        # l10n_br
     workalendar         # l10n_br
