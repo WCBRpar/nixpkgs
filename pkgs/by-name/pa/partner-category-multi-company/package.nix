@@ -5,5 +5,5 @@ fetchOdooAddon {
   owner = "OCA";
   repo = "multi-company";
   subdir = "partner_category_multi_company";
-  hash = "sha256-i/7RAZFNU6ER9CPKFgNiNyk2sSVTOtfVKR2Jqm8BmdY=";
+  hash = "sha256-LXKRMF//x0kSPS6VilH25a1nRSIjqFFTB9KhXn72ojQ=";
 }
