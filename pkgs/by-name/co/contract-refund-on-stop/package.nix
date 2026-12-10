@@ -6,5 +6,5 @@ fetchOdooAddon {
   owner = "OCA";
   repo = "contract";
   subdir = "contract_refund_on_stop";
-  hash = "sha256-n/seBPBZ3JJoAaK9eYLWI2Y1/e8wATm19cI4DxQCBoQ=";
+  hash = "sha256-QIXw/i5flIeTrvaXvPKgpqJmaOeAReTuJ8Oe3qLDbe8=";
 }
