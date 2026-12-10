@@ -9,7 +9,7 @@
     owner = "OCA";
     repo = "l10n-brazil";
     subdir = "l10n_br_hr";
-    hash = "sha256-/UDeKoErJUT7Swoiz3XpkNfD52tp1abJNO1SYDSC5Bg=";
+    hash = "sha256-P2STmuXXy10lsH6/He/BLWF041of8pWuYfEZGNT+BFE=";
   }# ;
 
 # in
