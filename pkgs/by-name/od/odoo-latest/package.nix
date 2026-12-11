@@ -90,6 +90,7 @@ python.pkgs.buildPythonApplication rec {
       python-magic
       python-dateutil
       pypdf2
+      pyjwt
       transitions
     ] ++ addonsPythonDeps))
   ];
@@ -122,6 +123,7 @@ python.pkgs.buildPythonApplication rec {
     workalendar         # l10n_br
     python-magic        # DMS
     python-dateutil     # hr_employee_relative
+    pyjwt               # onlyoffice-odoo
     pypdf2
     transitions
   ] ++ addonsPythonDeps;
